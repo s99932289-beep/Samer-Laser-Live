@@ -30,9 +30,6 @@ jobs:
       - name: Sync Android
         run: npx cap sync android
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Build APK
         working-directory: android
         run: |
