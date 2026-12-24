@@ -1,4 +1,4 @@
-name: Build Samer Laser Live APK
+name: Build Samer Laser Live APk
 
 on:
   workflow_dispatch:
