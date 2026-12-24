@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Samer Laser Live</string>
+    <string name="title_activity_main">Samer Laser Live</string>
+    <string name="package_name">com.samer.laserlive</string>
+    <string name="custom_url_scheme">com.samer.laserlive</string>
+</resources>
